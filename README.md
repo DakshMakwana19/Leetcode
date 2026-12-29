@@ -76,6 +76,7 @@ These is to track my daily leetcode journey
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/DakshMakwana19/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0067-add-binary](https://github.com/DakshMakwana19/Leetcode/tree/master/0067-add-binary) |
 | [0205-isomorphic-strings](https://github.com/DakshMakwana19/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/DakshMakwana19/Leetcode/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/DakshMakwana19/Leetcode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/DakshMakwana19/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/DakshMakwana19/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -124,6 +125,7 @@ These is to track my daily leetcode journey
 | [0217-contains-duplicate](https://github.com/DakshMakwana19/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/DakshMakwana19/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/DakshMakwana19/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/DakshMakwana19/Leetcode/tree/master/0242-valid-anagram) |
 | [0904-fruit-into-baskets](https://github.com/DakshMakwana19/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/DakshMakwana19/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3731-find-missing-elements](https://github.com/DakshMakwana19/Leetcode/tree/master/3731-find-missing-elements) |
@@ -135,6 +137,7 @@ These is to track my daily leetcode journey
 | [0088-merge-sorted-array](https://github.com/DakshMakwana19/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/DakshMakwana19/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/DakshMakwana19/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/DakshMakwana19/Leetcode/tree/master/0242-valid-anagram) |
 | [1331-rank-transform-of-an-array](https://github.com/DakshMakwana19/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/DakshMakwana19/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/DakshMakwana19/Leetcode/tree/master/3731-find-missing-elements) |

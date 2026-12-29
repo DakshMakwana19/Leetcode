@@ -39,6 +39,7 @@ These is to track my daily leetcode journey
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/DakshMakwana19/Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/DakshMakwana19/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/DakshMakwana19/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DakshMakwana19/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -115,6 +116,7 @@ These is to track my daily leetcode journey
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/DakshMakwana19/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/DakshMakwana19/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/DakshMakwana19/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/DakshMakwana19/Leetcode/tree/master/0205-isomorphic-strings) |
